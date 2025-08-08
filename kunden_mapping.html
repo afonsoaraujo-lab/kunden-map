@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_074c16bb30140d5795eb79d6b9346daf {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_074c16bb30140d5795eb79d6b9346daf" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_074c16bb30140d5795eb79d6b9346daf = L.map(
+                "map_074c16bb30140d5795eb79d6b9346daf",
+                {
+                    center: [51.1657, 10.4515],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 6,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a51f47d26976f673869bfce5ebdc3b31 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+            var marker_5a4e97a116d313cded5fc340093269a1 = L.marker(
+                [51.0942, 8.0839],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_4f4b6a3dfecb8ff17d9b513cca42b3bd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_202bfcd818b0d3f7dc48374c2723645f = $(`<div id="html_202bfcd818b0d3f7dc48374c2723645f" style="width: 100.0%; height: 100.0%;">Mennekes Elektrotechnik GmbH & Co. KG (NRW)</div>`)[0];
+            popup_4f4b6a3dfecb8ff17d9b513cca42b3bd.setContent(html_202bfcd818b0d3f7dc48374c2723645f);
+        
+
+        marker_5a4e97a116d313cded5fc340093269a1.bindPopup(popup_4f4b6a3dfecb8ff17d9b513cca42b3bd)
+        ;
+
+        
+    
+    
+            marker_5a4e97a116d313cded5fc340093269a1.bindTooltip(
+                `<div>
+                     Mennekes Elektrotechnik GmbH & Co. KG
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c2010a59efe3f2282e9aca705518525b = L.marker(
+                [48.212, 8.223],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_c56bb3154a311e5c17f2bf6b0987dcbf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a8c7e4150d98d5a08981ad1389e8b26e = $(`<div id="html_a8c7e4150d98d5a08981ad1389e8b26e" style="width: 100.0%; height: 100.0%;">Duravit AG (Baden-Württemberg)</div>`)[0];
+            popup_c56bb3154a311e5c17f2bf6b0987dcbf.setContent(html_a8c7e4150d98d5a08981ad1389e8b26e);
+        
+
+        marker_c2010a59efe3f2282e9aca705518525b.bindPopup(popup_c56bb3154a311e5c17f2bf6b0987dcbf)
+        ;
+
+        
+    
+    
+            marker_c2010a59efe3f2282e9aca705518525b.bindTooltip(
+                `<div>
+                     Duravit AG
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_267afa8045de5ef8f478a9ea19b2bdcc = L.marker(
+                [52.3759, 9.732],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_4c41efb2b50152ff45c857ba333f8f6c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3c60557a4facaa837270608af31357a8 = $(`<div id="html_3c60557a4facaa837270608af31357a8" style="width: 100.0%; height: 100.0%;">Nexans Deutschland GmbH (Niedersachsen)</div>`)[0];
+            popup_4c41efb2b50152ff45c857ba333f8f6c.setContent(html_3c60557a4facaa837270608af31357a8);
+        
+
+        marker_267afa8045de5ef8f478a9ea19b2bdcc.bindPopup(popup_4c41efb2b50152ff45c857ba333f8f6c)
+        ;
+
+        
+    
+    
+            marker_267afa8045de5ef8f478a9ea19b2bdcc.bindTooltip(
+                `<div>
+                     Nexans Deutschland GmbH
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e67dc03c47f2128e65819290d3c01f6f = L.marker(
+                [48.958, 9.886],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_4567dd5d3053eac0ddfc33f1df0bfb42 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_079bfa10b3a5d0093d613d84356e2ced = $(`<div id="html_079bfa10b3a5d0093d613d84356e2ced" style="width: 100.0%; height: 100.0%;">Rommelag SE & Co. KG (Baden-Württemberg)</div>`)[0];
+            popup_4567dd5d3053eac0ddfc33f1df0bfb42.setContent(html_079bfa10b3a5d0093d613d84356e2ced);
+        
+
+        marker_e67dc03c47f2128e65819290d3c01f6f.bindPopup(popup_4567dd5d3053eac0ddfc33f1df0bfb42)
+        ;
+
+        
+    
+    
+            marker_e67dc03c47f2128e65819290d3c01f6f.bindTooltip(
+                `<div>
+                     Rommelag SE & Co. KG
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_185a241110c96e7644208e930e534d2b = L.marker(
+                [47.443, 15.3],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_8bd5c23c142abd7680ec4b60bd658e12 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1e6a365fbd3728c7a6d801bf5c4fb256 = $(`<div id="html_1e6a365fbd3728c7a6d801bf5c4fb256" style="width: 100.0%; height: 100.0%;">Pankl AG (AT) (Österreich)</div>`)[0];
+            popup_8bd5c23c142abd7680ec4b60bd658e12.setContent(html_1e6a365fbd3728c7a6d801bf5c4fb256);
+        
+
+        marker_185a241110c96e7644208e930e534d2b.bindPopup(popup_8bd5c23c142abd7680ec4b60bd658e12)
+        ;
+
+        
+    
+    
+            marker_185a241110c96e7644208e930e534d2b.bindTooltip(
+                `<div>
+                     Pankl AG (AT)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8909d43d1c9ac0afc024ef66cbe108a4 = L.marker(
+                [50.143, 8.57],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_af4c4bc858a697bde6777d337d9347f0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fd189b7db64da6747bcd56ca833af037 = $(`<div id="html_fd189b7db64da6747bcd56ca833af037" style="width: 100.0%; height: 100.0%;">Beko Germany GmbH (Hessen)</div>`)[0];
+            popup_af4c4bc858a697bde6777d337d9347f0.setContent(html_fd189b7db64da6747bcd56ca833af037);
+        
+
+        marker_8909d43d1c9ac0afc024ef66cbe108a4.bindPopup(popup_af4c4bc858a697bde6777d337d9347f0)
+        ;
+
+        
+    
+    
+            marker_8909d43d1c9ac0afc024ef66cbe108a4.bindTooltip(
+                `<div>
+                     Beko Germany GmbH
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b90e48f6c59b8e8d7556b56d8a951d33 = L.marker(
+                [50.9242, 6.1191],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_51cebf5963623359c07411d1cd47b0fe = L.popup({"maxWidth": "100%"});
+
+        
+            var html_daf0752fca212b8796d6fddb76ac46b0 = $(`<div id="html_daf0752fca212b8796d6fddb76ac46b0" style="width: 100.0%; height: 100.0%;">Neumann & Esser (NEA) (NRW)</div>`)[0];
+            popup_51cebf5963623359c07411d1cd47b0fe.setContent(html_daf0752fca212b8796d6fddb76ac46b0);
+        
+
+        marker_b90e48f6c59b8e8d7556b56d8a951d33.bindPopup(popup_51cebf5963623359c07411d1cd47b0fe)
+        ;
+
+        
+    
+    
+            marker_b90e48f6c59b8e8d7556b56d8a951d33.bindTooltip(
+                `<div>
+                     Neumann & Esser (NEA)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_487e1332b37f775611185ca1a825616a = L.marker(
+                [50.962, 13.937],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_9fd09acf55d49f8d7db3f1b1f0c6e086 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0bc4ecb0e61e00690085f5cb442cf8e9 = $(`<div id="html_0bc4ecb0e61e00690085f5cb442cf8e9" style="width: 100.0%; height: 100.0%;">FEP Fahrzeugelektrik Pirna GmbH (Sachsen)</div>`)[0];
+            popup_9fd09acf55d49f8d7db3f1b1f0c6e086.setContent(html_0bc4ecb0e61e00690085f5cb442cf8e9);
+        
+
+        marker_487e1332b37f775611185ca1a825616a.bindPopup(popup_9fd09acf55d49f8d7db3f1b1f0c6e086)
+        ;
+
+        
+    
+    
+            marker_487e1332b37f775611185ca1a825616a.bindTooltip(
+                `<div>
+                     FEP Fahrzeugelektrik Pirna GmbH
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5748c387b70ab7be11f923ba3842c5c5 = L.marker(
+                [48.57, 10.488],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_a40702f2ce9d0c51bf1056433c4c5ea8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f595eafa7913923d1db6908fb1fb59bc = $(`<div id="html_f595eafa7913923d1db6908fb1fb59bc" style="width: 100.0%; height: 100.0%;">Grenzebach (Bayern)</div>`)[0];
+            popup_a40702f2ce9d0c51bf1056433c4c5ea8.setContent(html_f595eafa7913923d1db6908fb1fb59bc);
+        
+
+        marker_5748c387b70ab7be11f923ba3842c5c5.bindPopup(popup_a40702f2ce9d0c51bf1056433c4c5ea8)
+        ;
+
+        
+    
+    
+            marker_5748c387b70ab7be11f923ba3842c5c5.bindTooltip(
+                `<div>
+                     Grenzebach
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ae05603b2cabd1741a676de3dd08978a = L.marker(
+                [52.0302, 8.5325],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_0a28aef30f084a188923296ca7bdbc9d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5ccb006c7096d5260ddbf37a572046cb = $(`<div id="html_5ccb006c7096d5260ddbf37a572046cb" style="width: 100.0%; height: 100.0%;">Duerkopp Adler (NRW)</div>`)[0];
+            popup_0a28aef30f084a188923296ca7bdbc9d.setContent(html_5ccb006c7096d5260ddbf37a572046cb);
+        
+
+        marker_ae05603b2cabd1741a676de3dd08978a.bindPopup(popup_0a28aef30f084a188923296ca7bdbc9d)
+        ;
+
+        
+    
+    
+            marker_ae05603b2cabd1741a676de3dd08978a.bindTooltip(
+                `<div>
+                     Duerkopp Adler
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3eac3a9047bd625ab8fc6f22c53b0ef4 = L.marker(
+                [49.142, 9.21],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_cbd71ad8f68f633d4c1693d2dfbaf7db = L.popup({"maxWidth": "100%"});
+
+        
+            var html_bd2570bae7ca14b37eef1ce44c063f02 = $(`<div id="html_bd2570bae7ca14b37eef1ce44c063f02" style="width: 100.0%; height: 100.0%;">Läpple (Baden-Württemberg)</div>`)[0];
+            popup_cbd71ad8f68f633d4c1693d2dfbaf7db.setContent(html_bd2570bae7ca14b37eef1ce44c063f02);
+        
+
+        marker_3eac3a9047bd625ab8fc6f22c53b0ef4.bindPopup(popup_cbd71ad8f68f633d4c1693d2dfbaf7db)
+        ;
+
+        
+    
+    
+            marker_3eac3a9047bd625ab8fc6f22c53b0ef4.bindTooltip(
+                `<div>
+                     Läpple
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ad01c97b92178a9e0d4f0d465b0ef3fc = L.marker(
+                [51.957, 7.632],
+                {}
+            ).addTo(map_074c16bb30140d5795eb79d6b9346daf);
+        
+    
+        var popup_1dadb903ac80dc48fdf12644c5e6f0e3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b01f3718c5efb77dce29eaae92e261cb = $(`<div id="html_b01f3718c5efb77dce29eaae92e261cb" style="width: 100.0%; height: 100.0%;">Assmann (NRW)</div>`)[0];
+            popup_1dadb903ac80dc48fdf12644c5e6f0e3.setContent(html_b01f3718c5efb77dce29eaae92e261cb);
+        
+
+        marker_ad01c97b92178a9e0d4f0d465b0ef3fc.bindPopup(popup_1dadb903ac80dc48fdf12644c5e6f0e3)
+        ;
+
+        
+    
+    
+            marker_ad01c97b92178a9e0d4f0d465b0ef3fc.bindTooltip(
+                `<div>
+                     Assmann
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
